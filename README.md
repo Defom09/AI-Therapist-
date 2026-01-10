@@ -65,7 +65,7 @@ An empathetic AI-powered therapeutic assistant that provides natural voice-based
 
 ```bash
 git clone https://github.com/Defom09/AI-Therapist-.git
-cd "ai voice terapy"
+cd AI-Therapist-
 ```
 
 ### 2. Set Up Backend
@@ -370,4 +370,5 @@ This tool is designed to support your mental health journey, but it's not a subs
 ---
 
 Built with ❤️ for mental health awareness and support.
+
 
