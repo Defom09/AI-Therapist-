@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-01-03 15:30:00",
+  "session_summary": "During this 45-minute session, we explored feelings of anxiety related to workplace performance and interpersonal relationships. The conversation revealed patterns of perfectionism and fear of judgment that trace back to childhood experiences. We discussed coping mechanisms currently in use and identified opportunities for healthier emotional regulation.",
+  "key_insights": [
+    "Perfectionism serves as a protective mechanism against feelings of inadequacy, but it's creating burnout and social isolation",
+    "Voice patterns showed increased tension when discussing interactions with authority figures, suggesting unresolved childhood dynamics",
+    "The participant demonstrates strong self-awareness and willingness to explore difficult emotions, which is a significant strength",
+    "There's a recurring pattern of prioritizing others' needs over personal wellbeing, leading to resentment and exhaustion",
+    "Recent life transitions have triggered old feelings of not being 'good enough' that were managed better in the past"
+  ],
+  "identified_traumas": [
+    {
+      "type": "Childhood Emotional Neglect",
+      "description": "Parents were emotionally unavailable and focused primarily on academic achievement. Praise was conditional on performance, leading to beliefs that self-worth depends on constant success.",
+      "severity": "Medium"
+    },
+    {
+      "type": "Social Rejection",
+      "description": "Bullying experience in middle school created lasting fear of social judgment and tendency to withdraw when feeling vulnerable.",
+      "severity": "Medium"
+    },
+    {
+      "type": "Relationship Betrayal",
+      "description": "Past relationship where trust was broken has created hypervigilance in current relationships and difficulty with vulnerability.",
+      "severity": "Low"
+    }
+  ],
+  "emotional_patterns": [
+    "Anxiety spikes in anticipation of social situations, followed by relief when they're avoided (reinforcing avoidance behavior)",
+    "Self-criticism intensifies during moments of perceived failure or when receiving feedback",
+    "Tendency to intellectualize emotions rather than feeling them directly, possibly as a defense mechanism",
+    "Difficulty expressing needs or setting boundaries, leading to build-up of resentment",
+    "Uses humor and deflection when discussions become emotionally intense",
+    "Strong emotional reactions to perceived criticism or judgment from others"
+  ],
+  "recommendations": [
+    "Consider working with a licensed therapist specializing in anxiety and attachment to explore these patterns more deeply",
+    "Practice self-compassion exercises: treat yourself with the same kindness you'd offer a good friend facing similar challenges",
+    "Try mindfulness techniques to stay present with emotions rather than immediately analyzing them",
+    "Experiment with small boundary-setting in low-stakes situations to build confidence",
+    "Journal about moments when perfectionism feels most intense - what triggered it? What need is it trying to meet?",
+    "Explore grounding techniques (5-4-3-2-1 sensory exercise) when anxiety becomes overwhelming",
+    "Consider reading 'The Gifts of Imperfection' by Brené Brown for additional perspective on perfectionism",
+    "Give yourself permission to be 'good enough' rather than perfect in one area of life this week as an experiment"
+  ]
+}
+

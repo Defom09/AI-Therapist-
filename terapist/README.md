@@ -67,6 +67,7 @@ NEXT_PUBLIC_SITE_URL=http://localhost:3000
 3. Get your project URL from Settings → API
 4. Get your anon key from Settings → API → anon/public key
 5. Get your service role key from Settings → API → Service Role Key
+6. Set up the database schema by following the [Supabase Setup Guide](../SUPABASE_SETUP_GUIDE.md)
 
 #### OpenRouter
 1. Sign up at [openrouter.ai](https://openrouter.ai)

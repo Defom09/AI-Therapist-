@@ -64,7 +64,7 @@ An empathetic AI-powered therapeutic assistant that provides natural voice-based
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Defom09/AI-Therapist-.git
 cd "ai voice terapy"
 ```
 
@@ -119,10 +119,10 @@ OPENROUTER_API_KEY=your-openrouter-api-key
 
 See [Supabase Setup Guide](SUPABASE_SETUP_GUIDE.md) for detailed instructions.
 
-Run the SQL migration script in Supabase SQL Editor:
-```sql
--- See SUPABASE_SETUP_GUIDE.md for complete setup
-```
+1. Open Supabase SQL Editor in your project dashboard
+2. Copy and paste the contents of `supabase_setup.sql`
+3. Click "Run" to execute the migration script
+4. Verify the `therapy_sessions` table was created in Table Editor
 
 ### 5. Start the Application
 
@@ -366,13 +366,6 @@ This project is for educational and personal use. Please use responsibly and eth
 **You are not alone. Help is available.**
 
 This tool is designed to support your mental health journey, but it's not a substitute for professional care. If you're experiencing a mental health crisis, please reach out to a licensed professional or crisis hotline immediately.
-
----
-
-## 🎓 Tutorial Video
-
-Before you start, **make sure to follow this tutorial to set up the voice agent correctly**:  
-🎥 [Watch here](https://youtu.be/An4NwL8QSQ4?si=v1dNDDonmpCG1Els)
 
 ---
 
