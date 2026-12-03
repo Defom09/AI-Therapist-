@@ -65,3 +65,8 @@ coverage/
 *.pem
 .DS_Store
 
+
+# Private session data
+therapy_sessions.json
+*session_report*.json
+!example_session_report.json
